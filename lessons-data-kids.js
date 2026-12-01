@@ -1,6 +1,7 @@
 window.LEVEL_CONFIG = { eyebrow: '🤪 English for Cool Kids', accent: 'pink' };
 window.LESSONS = [
-  { slug:'gaming-english', icon:'🎮', badge:'⭐ Gaming', badgeType:'new', title:'Minecraft, Roblox & the English of Gaming', desc:"Noob, respawn, griefer, speedrun — the world of gaming has its own incredible language. Let's learn it.", mins:6, date:'2026-07-17' },
+  { slug:'kids/advent', icon:'🎄', badge:'⭐ Xmas', badgeType:'new', title:'Advent Calendar Chaos!', desc:"A calendar packed with jokes, puzzles, presents and riddles. The elves have gone craaaazy!', mins:24 days, date:'2026-12-01' },
+  { slug:'gaming-english', icon:'🎮', badge:'Gaming', badgeType:null, title:'Minecraft, Roblox & the English of Gaming', desc:"Noob, respawn, griefer, speedrun — the world of gaming has its own incredible language. Let's learn it.", mins:6, date:'2026-07-17' },
   { slug:'worldcup2026-kids', icon:'🦅⚽︎', badge:'World Cup 2026', badgeType:null, title:"It's the 2026 World Cup in the USA, Mexico and Canada!", desc:'Collect 6 country stickers. Learn cool football words. Win the Goal Rush!', mins:5, date:'2026-06-11' },
   { slug:'world', icon:'🦘', badge:'Around the World', badgeType:null, title:'What Kids Do in Different Countries', desc:'In Japan, kids clean their own classrooms. In Finland, they spend hours playing outside in the snow. What about you?', mins:5, date:'2026-04-27' },
   { slug:'eggscience', icon:'🔬', badge:'The Science of Eggs', badgeType:null, title:"Welcome to Professor Egg's Lab!", desc:'Does a sunfish really lay 300 million eggs in one go?', mins:5, date:'2026-04-01' },
