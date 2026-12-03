@@ -246,14 +246,15 @@ a{color:inherit;text-decoration:none}
 <div class="xg"><div><b id="xs1">0</b>Doors</div><div><b id="xs2">0%</b>Accuracy</div><div><b id="xs3">0</b>Day streak</div></div>
 <div class="xph"><b>✍️ Send a greeting today, in real English:</b><br>🎁 Merry Christmas and a happy New Year!<br>🎁 Wishing you a peaceful festive season.<br>🎁 Season’s greetings to you and your family.</div>
 <button class="eb" onclick="saveTree()">📸 Save my tree</button>
-<button class="go" style="margin-top:10px" onclick="xmDone()"><span>🏆&nbsp; Claim my badge</span><span>&rarr;</span></button>
+<button class="go" style="margin-top:10px" onclick="xmDone()"><span>🏆&nbsp; Claim my badge &amp; chocolate</span><span>&rarr;</span></button>
 </div></div>
 <div id="end"><div class="ec">
 <div class="bdg"><span>🎄</span>ADVENT</div>
 <h2>Advent Champion</h2><p>You opened all 24 doors of The Weekly Drop Advent Calendar</p>
-<div class="xb"><b id="e-xp">+0</b>XP EARNED</div>
+<div class="xb"><b id="e-xp">🍫 +0</b>CHOCOLATE COINS EARNED<span id="e-bx" style="display:block;font-size:13px;margin-top:8px;color:#fff;font-weight:800"></span></div>
 <div class="g3"><div><b id="e-c">0</b>Correct</div><div><b id="e-b">0</b>Best combo</div><div><b id="e-a">0%</b>Accuracy</div></div>
 <div class="nw">🔁 Your 24 words come back in review mode. Use 3 of them in an email this week!</div>
+<a href="/weeklydrop030/fun/" class="eb" style="background:var(--yel);border-color:var(--yel-d);color:var(--pitch);font-size:16px">🎁 Your FREE Christmas fun worksheet (all levels)</a>
 <div class="sn" id="sn">🎄 <b>Don’t lose this badge!</b><br>A free account saves your badges, streaks and vocabulary review.<a href="/signup/">Save my badge — FREE →</a></div>
 <button class="eb" onclick="EFCD_Share.openWorksheet(LESSON_LINK)">🖨️ Print / save worksheet</button>
 <button class="eb s" onclick="EFCD_Share.open(LESSON_LINK, window.LESSON_TITLE)">🔗 Share this lesson</button>
@@ -651,6 +652,10 @@ GAMES.idmatch=function(h){
   });
 };
 
+/* answer helpers: green = correct, red = your wrong pick, then a short explanation and a Next button */
+function markOpts(chosen){var all=document.querySelectorAll('#gm .opt'),k;for(k=0;k<all.length;k++){if(all[k].getAttribute('data-c')==='1')all[k].className='opt ok';}if(chosen.getAttribute('data-c')!=='1')chosen.className='opt no';}
+function afterAnswer(boxId,ok,html,nextFn,last){var bx=$(boxId);bx.className='fb show '+(ok?'r':'w');bx.innerHTML=(ok?'✅ ':'❌ ')+html+'<button class="btn y" id="gn2">'+(last?'Finish ✓':'Next →')+'</button>';$('gn2').onclick=nextFn;}
+
 /* 6 · Two Truths and a Lie */
 var TRUTHS=[
  [['In the UK, Christmas crackers contain a paper hat, a joke and a small toy.',1],['In Iceland, 13 Yule Lads visit children before Christmas.',1],['In Britain, Boxing Day is named after a boxing match held on 26 December.',0,'Boxing Day is named after the boxes of gifts once given to servants and tradespeople.']],
@@ -658,12 +663,12 @@ var TRUTHS=[
  [['In the UK, the personal tax year ends on 5 April.',1],['In the UK, a “white Christmas” officially means just one snowflake falling at a weather station.',1],['The advent calendar was invented in Britain.',0,'Advent calendars are a German idea.']],
  [['Dresden’s Striezelmarkt dates back to 1434.',1],['Real Dresden Stollen has an EU-protected name.',1],['The Frauenkirche in Dresden was rebuilt and reopened in 1995.',0,'The Frauenkirche reopened in 2005.']]];
 GAMES.truths=function(h,cfg){
-  var R=TRUTHS[cfg[1]],order=shuf([0,1,2]),t='',i;
-  for(i=0;i<3;i++)t+='<button class="opt" data-i="'+order[i]+'">'+R[order[i]][0]+'</button>';
-  h.innerHTML='<div class="gt2">Two Truths and a Lie 🤥</div><p class="gs2">Two of these are true. Which one is the LIE?</p>'+t+'<div class="gbx hid" id="tr"></div>';
-  onAllG('#gm .opt',function(e){var k=parseInt(e.getAttribute('data-i'),10),lie=0,j;for(j=0;j<3;j++)if(!R[j][1])lie=j;lockOpts();
-    var all=document.querySelectorAll('#gm .opt');for(j=0;j<all.length;j++)if(parseInt(all[j].getAttribute('data-i'),10)===lie)all[j].className='opt sel';
-    $('tr').className='gbx';$('tr').innerHTML=(k===lie?'🎯 Got it! ':'😅 Not this one! ')+'The lie was: “'+R[lie][0]+'”<br><small>'+R[lie][2]+'</small>';if(k===lie)confetti(innerWidth/2,300);gdone();});
+  var R=TRUTHS[cfg[1]],order=shuf([0,1,2]),t='',i,lie=0;
+  for(i=0;i<3;i++)if(!R[i][1])lie=i;
+  for(i=0;i<3;i++)t+='<button class="opt" data-i="'+order[i]+'" data-c="'+(order[i]===lie?1:0)+'">'+R[order[i]][0]+'</button>';
+  h.innerHTML='<div class="gt2">Two Truths and a Lie 🤥</div><p class="gs2">Two of these are true. Which one is the LIE?</p>'+t+'<div class="fb" id="tr"></div>';
+  onAllG('#gm .opt',function(e){var ok=e.getAttribute('data-c')==='1';lockOpts();markOpts(e);
+    var bx=$('tr');bx.className='fb show '+(ok?'r':'w');bx.innerHTML=(ok?'🎯 Got it! ':'😅 Not this one. ')+'The lie was: “'+R[lie][0]+'”<br><b>The truth:</b> '+R[lie][2]+'<br>The other two are true!';if(ok)confetti(innerWidth/2,300);gdone();});
 };
 
 /* 8 · False Friend Frenzy */
@@ -672,8 +677,8 @@ GAMES.frenzy=function(h){
   var q=shuf(FF).slice(0,8),i=0,sc=0;
   function show(){
     if(i>=8){h.innerHTML='<div class="gt2">Frenzy over! 🎉</div><div class="gbx">'+sc+' / 8 correct<br>'+(sc>=7?'False-friend expert! 🕵️':sc>=5?'Nicely spotted!':'Those traps get everyone! 😄')+'</div>';if(sc>=6)confetti(innerWidth/2,250);gdone();return;}
-    h.innerHTML='<div class="gt2">False Friend Frenzy ⚡</div><p class="gs2">Statement '+(i+1)+' of 8: true or false?</p><div class="gbx">'+q[i][0]+'</div><div class="gh"><button class="opt" style="width:44%;margin:1.5%" data-v="1">✅ True</button><button class="opt" style="width:44%;margin:1.5%" data-v="0">❌ False</button></div><div class="gbx hid" id="ff"></div>';
-    onAllG('#gm .opt',function(e){var v=parseInt(e.getAttribute('data-v'),10),ok=(v===q[i][1]);lockOpts();if(ok)sc++;$('ff').className='gbx';$('ff').innerHTML=(ok?'✅ Correct! ':'❌ Not quite. ')+q[i][2];i++;setTimeout(show,2100);});
+    h.innerHTML='<div class="gt2">False Friend Frenzy ⚡</div><p class="gs2">Statement '+(i+1)+' of 8: true or false?</p><div class="gbx">'+q[i][0]+'</div><div class="gh"><button class="opt" style="width:44%;margin:1.5%;text-align:center" data-c="'+(q[i][1]===1?1:0)+'">✅ True</button><button class="opt" style="width:44%;margin:1.5%;text-align:center" data-c="'+(q[i][1]===0?1:0)+'">❌ False</button></div><div class="fb" id="ff"></div>';
+    onAllG('#gm .opt',function(e){var ok=e.getAttribute('data-c')==='1';lockOpts();markOpts(e);if(ok)sc++;var cur=q[i];i++;afterAnswer('ff',ok,cur[2],show,i>=8);});
   }
   show();
 };
@@ -697,29 +702,48 @@ GAMES.scramble=function(h){
 };
 
 /* 12 · Emoji Idioms */
-var EMI=[['🌧️ + 🐱 + 🐶','It’s raining cats and dogs','It’s a wet Wednesday','It’s a pet shop'],['🔪 + 🍰','A piece of cake','A baking class','A puzzle night'],['💰 + 🌳 + 🚫','Money doesn’t grow on trees','Trees are expensive','The bank is closed'],['🐘 + 🏠','The elephant in the room','A zoo at home','Too big to fit'],['❄️ + 🔨','Break the ice','Hammer time','Cold storage'],['🔵 + 🌙','Once in a blue moon','A sad night','Moonlight blues'],['❄️ + 👣','Cold feet','A snow day','Footprints in snow'],['⏰ + 💰','Time is money','A late payment','A broken watch'],['🐟 + 🏜️','A fish out of water','Desert sushi','A dry lake']];
+var EMI=[
+['🌧️ + 🐱 + 🐶','It’s raining cats and dogs','It’s a wet Wednesday','It’s a pet shop','It means: it is raining very heavily. German: „Es regnet in Strömen.“ Example: “Take an umbrella, it’s raining cats and dogs!”'],
+['🔪 + 🍰','A piece of cake','A baking class','A puzzle night','It means: something is very easy. German: „ein Kinderspiel“. Example: “The test was a piece of cake.”'],
+['💰 + 🌳 + 🚫','Money doesn’t grow on trees','Trees are expensive','The bank is closed','It means: money is limited, so be careful with it. German: „Geld wächst nicht auf Bäumen.“ Example: “Turn off the lights! Money doesn’t grow on trees.”'],
+['🐘 + 🏠','The elephant in the room','A zoo at home','Too big to fit','It means: a big problem that everybody knows about but nobody mentions. German: „das heikle Thema, über das keiner spricht“. Example: “The budget is the elephant in the room.”'],
+['❄️ + 🔨','Break the ice','Hammer time','Cold storage','It means: to start a conversation when people feel awkward. German: „das Eis brechen“. Example: “A joke is a great way to break the ice.”'],
+['🔵 + 🌙','Once in a blue moon','A sad night','Moonlight blues','It means: very rarely. German: „alle Jubeljahre“. Example: “We only eat out once in a blue moon.”'],
+['❄️ + 👣','Cold feet','A snow day','Footprints in snow','It means: to suddenly feel nervous before something important. German: „kalte Füße bekommen“. Example: “He got cold feet before the wedding.”'],
+['⏰ + 💰','Time is money','A late payment','A broken watch','It means: time is valuable, so do not waste it. German: „Zeit ist Geld.“ Example: “Let’s start now: time is money.” Perfect for deadlines and billing!'],
+['🐟 + 🏜️','A fish out of water','Desert sushi','A dry lake','It means: to feel uncomfortable in an unfamiliar situation. German: „wie ein Fisch auf dem Trockenen“. Example: “At the tax conference I felt like a fish out of water.”']];
 GAMES.emoji=function(h){
   var q=shuf(EMI).slice(0,5),i=0,sc=0;
   function show(){
-    if(i>=5){h.innerHTML='<div class="gt2">Emoji genius! 🔎</div><div class="gbx">'+sc+' / 5 idioms decoded<br>'+(sc>=4?'You speak fluent emoji! 😎':'Good guessing!')+'</div>';if(sc>=4)confetti(innerWidth/2,250);gdone();return;}
+    if(i>=5){h.innerHTML='<div class="gt2">Emoji genius! 🔎</div><div class="gbx">'+sc+' / 5 idioms decoded<br>'+(sc>=4?'You speak fluent emoji! 😎':'Good guessing!')+'</div><div class="gs2">Use one of these idioms in an email or at a party this week!</div>';if(sc>=4)confetti(innerWidth/2,250);gdone();return;}
     var it=q[i],order=shuf([0,1,2]),t='',j;
     for(j=0;j<3;j++)t+='<button class="opt" data-c="'+(order[j]===0?1:0)+'">'+it[order[j]+1]+'</button>';
-    h.innerHTML='<div class="gt2">Emoji Idioms 🔎</div><p class="gs2">Idiom '+(i+1)+' of 5: what do the emojis mean?</p><div class="gbx" style="font-size:30px">'+it[0]+'</div>'+t+'<div class="gbx hid" id="ex"></div>';
-    onAllG('#gm .opt',function(e){var ok=e.getAttribute('data-c')==='1',all=document.querySelectorAll('#gm .opt'),k;lockOpts();for(k=0;k<all.length;k++)if(all[k].getAttribute('data-c')==='1')all[k].className='opt sel';if(ok)sc++;$('ex').className='gbx';$('ex').innerHTML=ok?'✅ Yes! '+it[1]:'😅 It was: '+it[1];i++;setTimeout(show,1500);});
+    h.innerHTML='<div class="gt2">Emoji Idioms 🔎</div><p class="gs2">Idiom '+(i+1)+' of 5: what do the emojis mean?</p><div class="gbx" style="font-size:30px">'+it[0]+'</div>'+t+'<div class="fb" id="ex"></div>';
+    onAllG('#gm .opt',function(e){var ok=e.getAttribute('data-c')==='1';lockOpts();markOpts(e);if(ok)sc++;i++;afterAnswer('ex',ok,'<b>'+it[1]+'</b><br>'+it[4],show,i>=5);});
   }
   show();
 };
 
 /* 15 · Christmas Quiz */
-var QZA=[['How many Yule Lads visit Iceland’s kids?','13','7','24'],['Which song was played in space in 1965?','Jingle Bells','Frosty the Snowman','Let It Snow'],['Tinsel was originally made from…','Real silver','Plastic','Spaghetti'],['Many families in Japan eat this at Christmas:','Fried chicken','Sushi pizza','Pancakes'],['The “X” in “Xmas” comes from…','The Greek letter Chi','A secret code','The number ten'],['In winter, reindeer eyes can turn…','Blue','Pink','Rainbow'],['On Christmas Eve in Norway, people hide their…','Brooms','Socks','Cookies'],['NORAD is famous at Christmas for…','Tracking Santa','Baking cookies','Wrapping presents'],['In Spain, the “Tió de Nadal” is a…','Log that “poops” presents','Dancing penguin','Giant snowman'],['Rudolph first appeared in a booklet for a…','Shop','Zoo','Bakery']];
+var QZA=[
+['How many Yule Lads visit Iceland’s kids?','13','7','24','Iceland’s 13 Yule Lads are mischievous characters. One arrives each night in the 13 nights before Christmas and leaves a small gift in a child’s shoe. Naughty children can get a potato!'],
+['Which song was played in space in 1965?','Jingle Bells','Frosty the Snowman','Let It Snow','In December 1965 the astronauts of Gemini 6 played “Jingle Bells” with a tiny harmonica and some bells. It is often called the first song played in space.'],
+['Tinsel was originally made from…','Real silver','Plastic','Spaghetti','Tinsel was first made from thin strips of real silver. Silver turns dark over time, so it was later replaced by cheaper materials. German: „Lametta“.'],
+['Many families in Japan eat this at Christmas:','Fried chicken','Sushi pizza','Pancakes','Since the 1970s, a famous advertising campaign has made fried chicken a Christmas tradition in Japan. Many families order their “Christmas bucket” weeks ahead!'],
+['The “X” in “Xmas” comes from…','The Greek letter Chi','A secret code','The number ten','X is the Greek letter Chi, the first letter of “Christ” in Greek. So “Xmas” is not rude, but avoid it in formal emails.'],
+['In winter, reindeer eyes can turn…','Blue','Pink','Rainbow','Reindeer eyes are golden in summer and can look blue in winter. The change helps them see better in the dark Arctic light.'],
+['On Christmas Eve in Norway, people hide their…','Brooms','Socks','Cookies','An old Norwegian belief says that witches and evil spirits come out on Christmas Eve to steal brooms. So many people hide them!'],
+['NORAD is famous at Christmas for…','Tracking Santa','Baking cookies','Wrapping presents','NORAD (the North American Aerospace Defense Command) “tracks” Santa every Christmas Eve. It started in 1955 after a newspaper advert printed the wrong phone number for Santa.'],
+['In Spain, the “Tió de Nadal” is a…','Log that “poops” presents','Dancing penguin','Giant snowman','In Catalonia, children “feed” a log with a painted face in December. On Christmas Eve they hit it with sticks and sing, until it “poops” small presents.'],
+['Rudolph first appeared in a booklet for a…','Shop','Zoo','Bakery','Rudolph was created in 1939 for a US department store. The famous song about him came ten years later, in 1949.']];
 GAMES.quiz=function(h){
   var q=shuf(QZA).slice(0,4),i=0,sc=0;
   function show(){
-    if(i>=4){h.innerHTML='<div class="gt2">Quiz done! 🎓</div><div class="gbx">'+sc+' / 4 correct<br>'+(sc===4?'Christmas brainiac! 🤓':sc>=2?'Nicely done!':'Now you know for the next party! 😄')+'</div>';if(sc>=3)confetti(innerWidth/2,250);gdone();return;}
+    if(i>=4){h.innerHTML='<div class="gt2">Quiz done! 🎓</div><div class="gbx">'+sc+' / 4 correct<br>'+(sc===4?'Christmas brainiac! 🤓':sc>=2?'Nicely done!':'Now you know for the next party! 😄')+'</div><div class="gs2">Tell a colleague one of today’s facts at the party! 🥂</div>';if(sc>=3)confetti(innerWidth/2,250);gdone();return;}
     var it=q[i],order=shuf([0,1,2]),t='',j;
     for(j=0;j<3;j++)t+='<button class="opt" data-c="'+(order[j]===0?1:0)+'">'+it[order[j]+1]+'</button>';
-    h.innerHTML='<div class="gt2">Christmas Quiz 🎓</div><p class="gs2">Question '+(i+1)+' of 4</p><div class="gbx">'+it[0]+'</div>'+t+'<div class="gs2" id="qf" style="min-height:20px"></div>';
-    onAllG('#gm .opt',function(e){var ok=e.getAttribute('data-c')==='1',all=document.querySelectorAll('#gm .opt'),k;lockOpts();for(k=0;k<all.length;k++)if(all[k].getAttribute('data-c')==='1')all[k].className='opt sel';if(ok)sc++;$('qf').innerHTML=ok?'✅ Correct!':'It was: '+it[1];i++;setTimeout(show,1200);});
+    h.innerHTML='<div class="gt2">Christmas Quiz 🎓</div><p class="gs2">Question '+(i+1)+' of 4</p><div class="gbx">'+it[0]+'</div>'+t+'<div class="fb" id="qf"></div>';
+    onAllG('#gm .opt',function(e){var ok=e.getAttribute('data-c')==='1';lockOpts();markOpts(e);if(ok)sc++;i++;afterAnswer('qf',ok,'<b>'+it[1]+'</b><br>'+it[4],show,i>=4);});
   }
   show();
 };
@@ -857,7 +881,7 @@ function xmDone(){$('xm').classList.remove('open');document.body.style.overflow=
 /* ═══ COMPLETION (only when all 24 doors are done) ═══ */
 async function showEnd(){
   var acc=P.t?Math.round(P.r/P.t*100):0;
-  $('e-xp').textContent='+'+S.xp;$('e-c').textContent=P.r;$('e-b').textContent=P.b||0;$('e-a').textContent=acc+'%';
+  var coins=100+doneCount()*15+P.r*5+(P.b||0)*10;$('e-xp').textContent='🍫 +'+coins;$('e-bx').textContent='That’s enough for '+Math.max(2,Math.round(coins/60))+' giant selection boxes! 🎁';$('e-c').textContent=P.r;$('e-b').textContent=P.b||0;$('e-a').textContent=acc+'%';
   $('end').classList.add('open');
   for(var i=0;i<5;i++)(function(j){setTimeout(function(){confetti(Math.random()*innerWidth,Math.random()*innerHeight*.5);},j*250);})(i);
   var logged=!!(window.EFCD_Auth&&EFCD_Auth.getCurrentUser&&EFCD_Auth.getCurrentUser());
