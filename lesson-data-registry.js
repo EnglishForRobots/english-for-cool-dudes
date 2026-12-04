@@ -6791,6 +6791,81 @@ const LESSON_DATA_REGISTRY = {
   ],
  
 },
+
+    'weekly-drop-issue-031': {
+
+  id:    'weekly-drop-issue-031',
+  title: 'The Weekly Drop - Issue 031 - Keep Your Head',
+  level: 'All Levels',
+  track: 'weekly-drop',
+  emoji: '🎩',
+  badge: 'Cool Head - Issue 031',
+
+  vocab: [
+    { word:'keep your head',   definition:'Stay calm when everybody else panics.',                                   example:'In a crisis, a good leader will ___ ___ ___.',               distractors:['make allowances','hold on','stoop'] },
+    { word:'make allowances',  definition:'Accept that someone has a reason for acting badly, and be patient with them.', example:'Be kind and ___ ___ for tired colleagues.',              distractors:['keep your head','hold on','stoop'] },
+    { word:'impostor',         definition:'Someone or something that pretends to be real.',                          example:'He said he was a doctor, but he was an ___.',                distractors:['knave','foe','sinew'] },
+    { word:'knave',            definition:'A dishonest man, a trickster (old word).',                                example:'In the old story, the ___ tricked the farmers.',             distractors:['foe','impostor','sinew'] },
+    { word:'twisted',          definition:'Changed so that it means something different.',                           example:'The newspaper ___ my words and made me look foolish.',       distractors:['stooped','unforgiving','Cockney'] },
+    { word:'stoop',            definition:'Bend your body down. Also: lower yourself to do something bad.',          example:'He would never ___ to cheating, even to win.',               distractors:['twisted','foe','sinew'] },
+    { word:'sinew',            definition:'A strong cord in the body that joins muscle to bone. Also: physical strength.', example:'She strained every ___ to finish the race.',           distractors:['foe','knave','impostor'] },
+    { word:'hold on',          definition:'Keep going and do not give up.',                                          example:'When you feel tired, ___ ___ a little longer.',              distractors:['stoop','keep your head','make allowances'] },
+    { word:'the common touch', definition:'The skill of staying friendly and normal with ordinary people, even if you are rich or famous.', example:'The star is rich but still has ___ ___ ___.', distractors:['the unforgiving','a foe','a sinew'] },
+    { word:'foe',              definition:'An enemy.',                                                               example:'In the film, the hero meets his old ___ on the bridge.',     distractors:['knave','impostor','sinew'] },
+    { word:'unforgiving',      definition:'Hard. Showing no mercy and giving no second chances.',                    example:'The boss was hard and ___: nobody got a second chance.',     distractors:['twisted','Cockney','foe'] },
+    { word:'Cockney',          definition:'A traditional working-class Londoner, or the way they speak.',            example:'Michael Caine spoke with a strong ___ accent.',              distractors:['unforgiving','twisted','impostor'] },
+  ],
+
+  grammar: {
+    topic: 'Modal verbs: can, could, should, must',
+    rule:  'After can, could, should and must we use the bare verb: "You should keep calm." Never add "to" and never add -s. SHOULD = advice. MUST = a strong rule. MUSTN\u2019T = forbidden (not the same as "don\u2019t have to").',
+    exercises: [
+      { sentence:'You ___ keep your head in a crisis.',               answer:'should',  wrong:['should to','ought','must to'],        explain:'Advice: should + bare verb. No "to"!' },
+      { sentence:'Caine ___ speak to crowds without fear.',           answer:'could',   wrong:['could to','coulds','can to'],         explain:'could + bare verb. Modals never take -s or "to".' },
+      { sentence:'Sorry, you ___ park here. It is forbidden.',        answer:'mustn\u2019t', wrong:['don\u2019t must','needn\u2019t','mustn\u2019t to'], explain:'mustn\u2019t = forbidden. needn\u2019t = not necessary.' },
+      { sentence:'She ___ finish the report today, or the boss will be angry.', answer:'must', wrong:['must to','musts','is must'], explain:'must = a strong rule. No "to".' },
+    ],
+  },
+
+  grammar2: {
+    topic: 'both … and, neither … nor, either … or',
+    rule:  'BOTH … AND adds two things. NEITHER … NOR says no to two things (German: weder … noch). EITHER … OR gives a choice. After neither … nor the verb agrees with the closer noun: "Neither Dad nor his brothers WERE angry."',
+    exercises: [
+      { sentence:'She is ___ calm and kind.',                         answer:'both',    wrong:['either','neither','each'],            explain:'both … and (sowohl … als auch).' },
+      { sentence:'Neither his foes ___ his friends could stop him.',  answer:'nor',     wrong:['or','and','but'],                     explain:'neither … nor (weder … noch).' },
+      { sentence:'He is ___ rich nor famous.',                        answer:'neither', wrong:['either','both','not only'],            explain:'neither … nor.' },
+      { sentence:'You can ___ stay calm or panic. Your choice!',      answer:'either',  wrong:['both','neither','nor'],               explain:'either … or = a choice between two.' },
+    ],
+  },
+
+  sentences: [
+    { words:['Keep','your','head','when','others','panic'],                      answer:'Keep your head when others panic',                  hint:'🎩 About staying calm...' },
+    { words:['Neither','foes','nor','friends','can','hurt','you'],               answer:'Neither foes nor friends can hurt you',             hint:'📜 A line from the poem...' },
+    { words:['Hold','on','when','your','body','is','finished'],                  answer:'Hold on when your body is finished',                hint:'💪 About willpower...' },
+    { words:['Caine','says','forty','instead','of','sixty'],                     answer:'Caine says forty instead of sixty',                 hint:'🎬 About the small surprise...' },
+  ],
+
+  word_builder: [
+    { word:'impostor', definition:'Someone who pretends to be real' },
+    { word:'twisted',  definition:'Changed to mean something else' },
+    { word:'stoop',    definition:'Bend down' },
+    { word:'sinew',    definition:'Strong cord joining muscle to bone' },
+    { word:'knave',    definition:'An old word for a dishonest man' },
+    { word:'cockney',  definition:'A traditional working-class Londoner' },
+  ],
+
+  true_false: [
+    { statement:'Sir Michael Caine died in December 2026 at the age of 93.',                         correct:true,  reveal:'✅ TRUE! He died peacefully at home on 1 December 2026.' },
+    { statement:'Kipling\u2019s poem "If" is advice from a father to his son.',                      correct:true,  reveal:'✅ TRUE! "…you\u2019ll be a Man, my son!"' },
+    { statement:'Caine played Scrooge in The Muppet Christmas Carol.',                               correct:true,  reveal:'✅ TRUE! Completely seriously, next to Kermit and Miss Piggy.' },
+    { statement:'Kipling says success and failure are both impostors.',                              correct:true,  reveal:'✅ TRUE! "Treat those two impostors just the same."' },
+    { statement:'Caine says "forty seconds" where Kipling wrote "sixty".',                           correct:true,  reveal:'✅ TRUE! A slip or a gift? Nobody knows.' },
+    { statement:'Caine grew up rich in the north of England.',                                       correct:false, reveal:'❌ FALSE! He grew up poor in south London.' },
+    { statement:'Caine says wars are often started by men too old to fight them.',                   correct:true,  reveal:'✅ TRUE! He was a soldier in Korea at 19.' },
+    { statement:'A "knave" is an honest, brave man.',                                                correct:false, reveal:'❌ FALSE! A knave is a dishonest man, a trickster.' },
+  ],
+
+},
    };
 
 window.LESSON_DATA_REGISTRY = LESSON_DATA_REGISTRY;
