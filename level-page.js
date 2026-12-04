@@ -240,6 +240,7 @@
      'language-learning-ai':  'language-learning-age-of-ai-advanced',
      'weeklydrop029':  'weekly-drop-issue-029',
      'weeklydrop030':  'weekly-drop-issue-030',
+     'weeklydrop031':  'weekly-drop-issue-031',
   };
 /* EFCD-AUTO-START */
 /* EFCD-AUTO-END */
