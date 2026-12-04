@@ -1531,6 +1531,26 @@
       ],
     },
 
+                 'weekly-drop-issue-031': {
+      title:   'The Weekly Drop - Issue 031 - Keep Your Head',
+      level:   'All Levels',
+      grammar: 'Modal verbs (can, could, should, must); both … and, neither … nor, either … or',
+      vocab: [
+        { word:'keep your head',   definition:'Stay calm when everybody else panics.' },
+        { word:'make allowances',  definition:'Accept that someone has a reason for acting badly, and be patient with them.' },
+        { word:'impostor',         definition:'Someone or something that pretends to be real.' },
+        { word:'knave',            definition:'A dishonest man, a trickster (old word).' },
+        { word:'twisted',          definition:'Changed so that it means something different.' },
+        { word:'stoop',            definition:'Bend your body down. Also: lower yourself to do something bad.' },
+        { word:'sinew',            definition:'A strong cord in the body that joins muscle to bone. Also: physical strength.' },
+        { word:'hold on',          definition:'Keep going and do not give up.' },
+        { word:'the common touch', definition:'The skill of staying friendly and normal with ordinary people, even if you are rich or famous.' },
+        { word:'foe',              definition:'An enemy.' },
+        { word:'unforgiving',      definition:'Hard. Showing no mercy and giving no second chances.' },
+        { word:'Cockney',          definition:'A traditional working-class Londoner, or the way they speak.' },
+      ],
+    },
+
   };
 /* EFCD-AUTO-START */
 /* EFCD-AUTO-END */
