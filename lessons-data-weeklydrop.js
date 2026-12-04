@@ -5,8 +5,8 @@ window.LEVEL_CONFIG = {
 
 window.LESSONS = [
     { slug:'weeklydrop031', icon:'🎩📜', badge:'Issue 031', badgeType:'new', title:'Keep Your Head: Michael Caine Reads "If"', desc:"Sir Michael Caine has died aged 93. Hear him read Kipling's most famous poem, and learn to keep your head when everyone around you loses theirs.", mins:6, date:'2026-12-04', tags:['culture','poetry','vocabulary','grammar'] },
-  { slug:'weeklydrop030', icon:'🎄🎁🎅', badge:'Advent Special', badgeType:'new', title:'The Weekly Drop Advent Calendar', desc:'24 doors, 24 cracker jokes and a tree to decorate. One festive English challenge a day from 1 December!', mins:2, date:'2026-12-01', tags:['culture','festive','vocabulary'] },
-    { slug:'weeklydrop029', icon:'💷🏬📉', badge:'Issue 029', badgeType:'new', title:'Everything for a Pound… Until Now', desc:"Poundland has gone into administration, 11,000 jobs are at risk, and the owner is also the lender. What went wrong?", mins:5, date:'2026-11-27', tags:['business','finance','news'] },
+  { slug:'weeklydrop030', icon:'🎄🎁🎅', badge:'Advent Special', badgeType:null, title:'The Weekly Drop Advent Calendar', desc:'24 doors, 24 cracker jokes and a tree to decorate. One festive English challenge a day from 1 December!', mins:2, date:'2026-12-01', tags:['culture','festive','vocabulary'] },
+    { slug:'weeklydrop029', icon:'💷🏬📉', badge:'Issue 029', badgeType:null, title:'Everything for a Pound… Until Now', desc:"Poundland has gone into administration, 11,000 jobs are at risk, and the owner is also the lender. What went wrong?", mins:5, date:'2026-11-27', tags:['business','finance','news'] },
     { slug:'weeklydrop028', icon:'🗳️💰', badge:'Issue 028', badgeType:null, title:'California Says No to the Billionaire Tax', desc:"California voters rejected Prop 40, a one-time 5% tax on billionaires. Supporters say it is only round one.", mins:5, date:'2026-11-20', tags:['business','tax','finance','politics'] },
   { slug:'weeklydrop027', icon:'🔦🥫💧', badge:'Issue 027', badgeType:null, title:'Be Ready: 72 Hours On Your Own', desc:"The UK government says: stock up for three days. Is it smart planning or scaremongering? Two experts disagree.", mins:5, date:'2026-11-13', tags:['society','safety','news'] },
     { slug:'weeklydrop026', icon:'👛🔒💳', badge:'Issue 026', badgeType:null, title:'Where Did My Money Go?', desc:"Claude can now read your bank account, but it cannot move one cent. Meet Personal Finance.", mins:5, date:'2026-11-06', tags:['ai','finance','money','tech'] },
@@ -35,7 +35,7 @@ window.LESSONS = [
   { slug:'weeklydrop003', icon:'✂️🍫', badge:'Issue 003', badgeType:null, title:'Shrinkflation — Why Chocolate Is Getting Smaller!', desc:"Your Easter egg shrank — but the price didn't. Welcome to shrinkflation.", mins:5, date:'2026-04-17', tags:['business'] },
   { slug:'weeklydrop002', icon:'📉', badge:'Issue 002', badgeType:null, title:"Germany's Insolvency Wave", desc:'24,064 companies filed for insolvency in Germany in 2025. Your clients may be suffering.', mins:5, date:'2026-03-26', tags:['business'] },
   { slug:'weeklydropoil', icon:'🛢️', badge:'Issue 001', badgeType:null, title:"Iran, Oil & Prof Jiang's Predictions", desc:"The Strait of Hormuz is blocked. Brent Crude hit $120. One professor saw it all coming. Can you crack the activities?", mins:5, date:'2026-03-16', tags:['business'] },
-  { slug:null, icon:'🔒', badge:null, badgeType:'soon', title:'Issue 030 — Xmas Special - Coming Soon', desc:'A new issue drops every week — check back soon!', mins:null, date:null },
+  { slug:null, icon:'🔒', badge:null, badgeType:'soon', title:'Issue 032 — Coming Soon', desc:'A new issue drops every week — check back soon!', mins:null, date:null },
 ];
 /* EFCD-AUTO-START */
 /* EFCD-AUTO-END */
