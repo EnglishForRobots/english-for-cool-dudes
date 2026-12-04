@@ -4,6 +4,7 @@ window.LEVEL_CONFIG = {
 };
 
 window.LESSONS = [
+    { slug:'weeklydrop031', icon:'🎩📜', badge:'Issue 031', badgeType:'new', title:'Keep Your Head: Michael Caine Reads "If"', desc:"Sir Michael Caine has died aged 93. Hear him read Kipling's most famous poem, and learn to keep your head when everyone around you loses theirs.", mins:6, date:'2026-12-04', tags:['culture','poetry','vocabulary','grammar'] },
   { slug:'weeklydrop030', icon:'🎄🎁🎅', badge:'Advent Special', badgeType:'new', title:'The Weekly Drop Advent Calendar', desc:'24 doors, 24 cracker jokes and a tree to decorate. One festive English challenge a day from 1 December!', mins:2, date:'2026-12-01', tags:['culture','festive','vocabulary'] },
     { slug:'weeklydrop029', icon:'💷🏬📉', badge:'Issue 029', badgeType:'new', title:'Everything for a Pound… Until Now', desc:"Poundland has gone into administration, 11,000 jobs are at risk, and the owner is also the lender. What went wrong?", mins:5, date:'2026-11-27', tags:['business','finance','news'] },
     { slug:'weeklydrop028', icon:'🗳️💰', badge:'Issue 028', badgeType:null, title:'California Says No to the Billionaire Tax', desc:"California voters rejected Prop 40, a one-time 5% tax on billionaires. Supporters say it is only round one.", mins:5, date:'2026-11-20', tags:['business','tax','finance','politics'] },
