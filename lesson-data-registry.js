@@ -6866,6 +6866,85 @@ const LESSON_DATA_REGISTRY = {
   ],
 
 },
+
+    'weekly-drop-issue-032': {
+
+  id:    'weekly-drop-issue-032',
+  title: 'The Weekly Drop - Issue 032 - On Set with Santa Arnold',
+  level: 'All Levels',
+  track: 'weekly-drop',
+  emoji: '🎅',
+  badge: 'Jolly Elf - Issue 032',
+
+  vocab: [
+    { word:'festive',          definition:'Happy and ready for a celebration, like at Christmas.',              example:'The whole town looks very ___ with lights and trees.',          distractors:['naughty','ultimate','sleigh'] },
+    { word:'jolly',            definition:'Cheerful and happy, always laughing.',                               example:'Santa is a ___ old man who always laughs.',                     distractors:['naughty','ultimate','elf'] },
+    { word:'naughty',          definition:'Behaving badly in a cheeky way. Mostly for children.',               example:'Kids on the ___ list may get no gifts.',                        distractors:['jolly','festive','ultimate'] },
+    { word:'stocking',         definition:'A long sock you hang up at Christmas to fill with small gifts.',     example:'I hang a ___ by the fireplace for small gifts.',                distractors:['bauble','tinsel','chimney'] },
+    { word:'bauble',           definition:'A shiny ball you hang on a Christmas tree.',                         example:'A red ___ fell off the Christmas tree.',                        distractors:['tinsel','stocking','carol'] },
+    { word:'tinsel',           definition:'Thin, shiny strings used to decorate a Christmas tree.',             example:'There is shiny ___ on every branch of the tree.',               distractors:['bauble','carol','sleigh'] },
+    { word:'sleigh',           definition:'A vehicle pulled over snow, like Santa’s.',                          example:'Santa’s ___ is pulled by reindeer.',                            distractors:['chimney','stocking','elf'] },
+    { word:'reindeer',         definition:'A big deer from cold places. Reindeer pull Santa’s sleigh.',         example:'Rudolph is the most famous ___ in the world.',                  distractors:['elf','sleigh','bauble'] },
+    { word:'chimney',          definition:'A tall pipe on a roof that lets smoke out.',                         example:'Santa comes down the ___ to get into the house.',               distractors:['sleigh','stocking','reindeer'] },
+    { word:'carol',            definition:'A traditional Christmas song.',                                      example:'We sing a ___ together around the tree.',                       distractors:['bauble','stocking','tinsel'] },
+    { word:'mulled wine',      definition:'Hot red wine with spices and sugar.',                                example:'At the market I bought a cup of hot ___ ___.',                  distractors:['carol','tinsel','bauble'] },
+    { word:'Christmas Eve',    definition:'24 December: the day before Christmas Day.',                         example:'In Germany we open our presents on ___ ___.',                   distractors:['mulled wine','Christmas spirit','jolly'] },
+    { word:'elf',              definition:'A small magic helper who makes Santa’s toys.',                       example:'The ___ wrapped a hundred gifts for Santa.',                    distractors:['reindeer','sleigh','carol'] },
+    { word:'fire',             definition:'To tell someone to leave their job.',                                example:'The grumpy boss wants to ___ the lazy elf.',                    distractors:['carol','elf','sleigh'] },
+    { word:'Christmas spirit', definition:'The happy, kind feeling at Christmas time.',                         example:'Music and lights put me in the ___ ___.',                       distractors:['mulled wine','Christmas Eve','festive'] },
+    { word:'ultimate',         definition:'The best or most perfect of its kind.',                              example:'Santa is the ___ character. Everybody knows him.',              distractors:['jolly','festive','naughty'] },
+  ],
+
+  grammar: {
+    topic: 'Relative clauses: who, which, whose',
+    rule:  'Use WHO for people, WHICH (or THAT) for things and WHOSE for belonging: "the man whose beard is white". Careful: WHO\'S means "who is".',
+    exercises: [
+      { sentence:'Santa is the man ___ brings gifts to kids.',            answer:'who',   wrong:['which','whose','what'],   explain:'A person who does something = WHO.' },
+      { sentence:'The sleigh ___ Santa drives is full of gifts.',         answer:'which', wrong:['who','whose','what'],     explain:'Things = WHICH (or THAT). WHO is only for people.' },
+      { sentence:'Santa, ___ sleigh is full of gifts, lands on the roof.', answer:'whose', wrong:['who’s','which','who'],  explain:'WHOSE = dessen/deren. WHO\'S = who is.' },
+      { sentence:'The elf ___ was fired looked very sad.',                answer:'who',   wrong:['which','whose','what'],   explain:'An elf is a character like a person, so we use WHO.' },
+    ],
+  },
+
+  grammar2: {
+    topic: 'Gerund or infinitive: -ing vs to + verb',
+    rule:  'After enjoy, finish and look forward to, use the -ing form. After want, decide and hope, use to + verb. In "look forward to", the word "to" is a preposition, so we say: "look forward to seeing".',
+    exercises: [
+      { sentence:'I enjoy ___ carols on Christmas Eve.',      answer:'singing', wrong:['to sing','sing','sang'],      explain:'enjoy + -ing.' },
+      { sentence:'Arnold decided ___ Santa this year.',       answer:'to play', wrong:['playing','play','played'],    explain:'decide + to + verb.' },
+      { sentence:'We look forward to ___ you in 2027!',       answer:'seeing',  wrong:['to see','see','saw'],        explain:'look forward to + -ing. "to" is a preposition here.' },
+      { sentence:'The kids hope ___ a lot of presents.',      answer:'to get',  wrong:['getting','get','got'],       explain:'hope + to + verb.' },
+    ],
+  },
+
+  sentences: [
+    { words:['Santa','comes','down','the','chimney','on','Christmas','Eve'],  answer:'Santa comes down the chimney on Christmas Eve',  hint:'🎅 About the big night...' },
+    { words:['The','man','whose','beard','is','white','is','Santa'],          answer:'The man whose beard is white is Santa',          hint:'🧔 About his beard...' },
+    { words:['We','look','forward','to','seeing','you','in','2027'],          answer:'We look forward to seeing you in 2027',          hint:'🎆 About the new year...' },
+    { words:['The','boss','wants','to','fire','the','lazy','elf'],            answer:'The boss wants to fire the lazy elf',            hint:'🧝 About a sleepy helper...' },
+  ],
+
+  word_builder: [
+    { word:'bauble',   definition:'A shiny ball for the Christmas tree' },
+    { word:'tinsel',   definition:'Thin, shiny strings for the tree' },
+    { word:'chimney',  definition:'Santa goes down this to enter the house' },
+    { word:'reindeer', definition:'The animal that pulls Santa’s sleigh' },
+    { word:'naughty',  definition:'Behaving badly in a cheeky way' },
+    { word:'stocking', definition:'A long sock hung up for small gifts' },
+  ],
+
+  true_false: [
+    { statement:'Arnold plays Santa in a Christmas commercial for Prime.',                         correct:true,  reveal:'✅ TRUE! The video shows how Prime made its festive commercial.' },
+    { statement:'Santa is the ultimate character because nobody in the world does not know him.',  correct:true,  reveal:'✅ TRUE! Everybody knows Santa.' },
+    { statement:'In the video, Santa jokes to the elves: “You’re hired!”',                         correct:false, reveal:'❌ FALSE! He jokes: “Every elf, you’re FIRED!”' },
+    { statement:'On Christmas Eve Santa comes down the chimney.',                                  correct:true,  reveal:'✅ TRUE! He puts the gifts in the stockings.' },
+    { statement:'Kids on the naughty list always get the biggest presents.',                       correct:false, reveal:'❌ FALSE! Naughty kids may get no gifts at all.' },
+    { statement:'The English word “elf” means the number 11.',                                     correct:false, reveal:'❌ FALSE! “elf” = Wichtel. The number 11 is “eleven”.' },
+    { statement:'“To fire” someone can mean to tell them to leave their job.',                     correct:true,  reveal:'✅ TRUE! Fire = entlassen.' },
+    { statement:'Arnold says a tree lighting in New York gets him into the Christmas spirit.',     correct:true,  reveal:'✅ TRUE! It really gets him into the Christmas spirit.' },
+  ],
+
+},
    };
 
 window.LESSON_DATA_REGISTRY = LESSON_DATA_REGISTRY;
