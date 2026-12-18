@@ -1551,6 +1551,30 @@
       ],
     },
 
+                  'weekly-drop-issue-032': {
+      title:   'The Weekly Drop - Issue 032 - On Set with Santa Arnold',
+      level:   'All Levels',
+      grammar: 'Relative clauses (who, which, whose); gerund vs infinitive (enjoy + -ing, decide + to, look forward to + -ing)',
+      vocab: [
+        { word:'festive',          definition:'Happy and ready for a celebration, like at Christmas.' },
+        { word:'jolly',            definition:'Cheerful and happy, always laughing.' },
+        { word:'naughty',          definition:'Behaving badly in a cheeky way. Mostly for children.' },
+        { word:'stocking',         definition:'A long sock you hang up at Christmas to fill with small gifts.' },
+        { word:'bauble',           definition:'A shiny ball you hang on a Christmas tree.' },
+        { word:'tinsel',           definition:'Thin, shiny strings used to decorate a Christmas tree.' },
+        { word:'sleigh',           definition:'A vehicle pulled over snow, like Santa’s.' },
+        { word:'reindeer',         definition:'A big deer from cold places. Reindeer pull Santa’s sleigh.' },
+        { word:'chimney',          definition:'A tall pipe on a roof that lets smoke out.' },
+        { word:'carol',            definition:'A traditional Christmas song.' },
+        { word:'mulled wine',      definition:'Hot red wine with spices and sugar.' },
+        { word:'Christmas Eve',    definition:'24 December: the day before Christmas Day.' },
+        { word:'elf',              definition:'A small magic helper who makes Santa’s toys.' },
+        { word:'fire',             definition:'To tell someone to leave their job.' },
+        { word:'Christmas spirit', definition:'The happy, kind feeling at Christmas time.' },
+        { word:'ultimate',         definition:'The best or most perfect of its kind.' },
+      ],
+    },
+
   };
 /* EFCD-AUTO-START */
 /* EFCD-AUTO-END */
