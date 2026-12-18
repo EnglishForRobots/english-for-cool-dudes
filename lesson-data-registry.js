@@ -6802,7 +6802,7 @@ const LESSON_DATA_REGISTRY = {
   badge: 'Cool Head - Issue 031',
 
   vocab: [
-    { word:'keep your head',   definition:'Stay calm when everybody else panics.',                                   example:'In a crisis, a good leader will ___ ___ ___.',               distractors:['make allowances','hold on','stoop'] },
+    { word:'keep your head',   definition:'Stay calm when everybody else panics.',                                   example:'In a crisis, you should try to ___ ___ ___.',               distractors:['make allowances','hold on','stoop'] },
     { word:'make allowances',  definition:'Accept that someone has a reason for acting badly, and be patient with them.', example:'Be kind and ___ ___ for tired colleagues.',              distractors:['keep your head','hold on','stoop'] },
     { word:'impostor',         definition:'Someone or something that pretends to be real.',                          example:'He said he was a doctor, but he was an ___.',                distractors:['knave','foe','sinew'] },
     { word:'knave',            definition:'A dishonest man, a trickster (old word).',                                example:'In the old story, the ___ tricked the farmers.',             distractors:['foe','impostor','sinew'] },
