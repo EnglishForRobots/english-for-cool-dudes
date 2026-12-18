@@ -6811,7 +6811,7 @@ const LESSON_DATA_REGISTRY = {
     { word:'sinew',            definition:'A strong cord in the body that joins muscle to bone. Also: physical strength.', example:'She strained every ___ to finish the race.',           distractors:['foe','knave','impostor'] },
     { word:'hold on',          definition:'Keep going and do not give up.',                                          example:'When you feel tired, ___ ___ a little longer.',              distractors:['stoop','keep your head','make allowances'] },
     { word:'the common touch', definition:'The skill of staying friendly and normal with ordinary people, even if you are rich or famous.', example:'The star is rich but still has ___ ___ ___.', distractors:['the unforgiving','a foe','a sinew'] },
-    { word:'foe',              definition:'An enemy.',                                                               example:'In the film, the hero meets his old ___ on the bridge.',     distractors:['knave','impostor','sinew'] },
+    { word:'foe',              definition:'An enemy.',                                                               example:'In the film, the hero meets his old ___ on the bridge.',     distractors:['mercy','Cockney','sinew'] },
     { word:'unforgiving',      definition:'Hard. Showing no mercy and giving no second chances.',                    example:'The boss was hard and ___: nobody got a second chance.',     distractors:['twisted','Cockney','foe'] },
     { word:'Cockney',          definition:'A traditional working-class Londoner, or the way they speak.',            example:'Michael Caine spoke with a strong ___ accent.',              distractors:['unforgiving','twisted','impostor'] },
   ],
